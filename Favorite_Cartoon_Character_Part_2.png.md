@@ -1,0 +1,1 @@
+![](https://github.com/suwitpongk/web-homework/blob/master/Preview/Favorite_Cartoon_Character_Part_2.png)
